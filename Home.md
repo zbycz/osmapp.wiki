@@ -30,7 +30,7 @@ https://ent8r.github.io/NotesReview/?query=osmapp
 * zobrazení OSM prvků  – s obrázkem z Wikipedie, Mapillary či Fody
 * editace OSM prvků  – pro nepřihlášené uživatele vkládá poznámky
 * vyhledávač – zkuste třeba "Lidl, Bratislava"
-* vektorové mapy – s možností naklopení do 3D (resp 2.5D)
+* vektorové mapy – s možností naklopení do 3D, resp 2.5D (tahnout myší kompas, či táhnout dvěma prsty dolů)
 * turistická mapa – nová od MapTileru - vektorová, včetně značených tras
 * přepínač vrstev – zatím základní, ale lze přidat vlastní vrstvy
 * mobilní aplikace – viz osmapp.org/install
