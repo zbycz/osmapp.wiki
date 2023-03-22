@@ -1,19 +1,5 @@
 Welcome to the osmapp wiki!
 
-## Features:
-* clickable map – poi, cities, localities, ponds (more coming soon)
-* info panel – images from Wikipedia, Mapillary or Fody
-* editing – for anonymous users inserts a note
-* search engine – try for example "Tesco, London"
-* vector maps – with the possibility of tilting to 3D (drag the compass, or two fingers drag)
-* tourist map – new from MapTiler: vector, including marked routes
-* layer switcher – still basic, but you can add your own layers
-* mobile applications – see osmapp.org/install
-* permanent URLs –  eg. osmapp.org/way/123557148 
-* creating POIs – after clicking the coordinates (see eg. osmapp.org/50.1,14.39)
-* languages ​​– interface in English in Czech
-* undelete – undo accidental delete in osmapp or elsewhere, eg. here
-* and lot of little things 🙂
 
 
 
