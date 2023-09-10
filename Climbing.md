@@ -69,3 +69,7 @@ const node_route = {
 };
 
 ```
+
+
+- https://community.openstreetmap.org/t/tagging-for-climbing/58046/3
+- https://wiki.openstreetmap.org/wiki/Talk:Climbing#How_can_we_get_the_climbing_sites_(!)_quickly_into_OSM?
