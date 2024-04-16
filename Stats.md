@@ -4,14 +4,16 @@
 - 68 notes - [link](https://ent8r.github.io/NotesReview/?view=list&query=osmapp&limit=250)
 
 ## Hackernews numbers (2023-12-28)
+
 https://news.ycombinator.com/item?id=38795559
 
-invocations of osmapp.org/
-- before hn 100-300x/day
-- hn - hobby plan: 64k
-   - pro trial plan: 38k
+- optimization + more numbers here: https://github.com/zbycz/osmapp/pull/219
 
-- optimization https://github.com/zbycz/osmapp/pull/219
+invocations of `osmapp.org/`:
+- before hn: 100-300x/day
+- during hn first 2 days: 50k/day 
+   - on hobby plan: 64k
+   - on pro trial plan: 38k
 
 ### Notes:
 
