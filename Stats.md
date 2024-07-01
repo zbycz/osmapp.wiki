@@ -1,8 +1,11 @@
 ## General stats
 
-| month | [vercel requests][1] | [maptiler tiles][2] | [changesets][3] | [notes][4]
-| ----- | -------------------- | ------------------- | --------------- | ----------
-| 24/5  | [53,295][2405]       | 553,318             | 53 (11)         | 7
+| month | [vercel requests][1]  | [maptiler tiles][2] | [changesets][3] | [notes][4]
+| ----- | --------------------- | ------------------- | --------------- | ----------
+| 24/5  | [53,295][2405]        | 553,318             | 53 (11)         | 7
+| 24/6  | [46,887 + 6,652][2406]| 592,193             | 66 (19)         | 5
+Note: vercel requests are `osmapp.org/default/[...all]` + `openclimbing.org/default/[...alll]`
+
 
 [1]: https://vercel.com/osm-app-team/~/usage/networking-top-paths?projectId=Qmb4HvSwhfLRJYf8UF6ZRN7FPCKxoeFgiSpVRUwaSdA92V&from=1714514400000&to=1717192799000
 [2]: https://cloud.maptiler.com/account/analytics?chart=bar&classifier=services&period=last_billing_period&group=request
@@ -11,7 +14,7 @@
 [4]: https://ent8r.github.io/NotesReview/?view=list&query=osmapp&limit=250&after=2024-05-01&before=2024-05-31
 
 [2405]: https://github.com/zbycz/osmapp/assets/385047/2801beca-7026-49ee-8713-9e20a196681c
-
+[2406]: https://github.com/zbycz/osmapp/assets/385047/5d64b446-9643-46c1-ba13-1809cc12d7a7
 
 2021 to 2024-01-04
 - 593 changesets (30 deletion changesets) - [link](https://osmcha.org/?filters=%7B%22comment%22%3A%5B%7B%22label%22%3A%22%23osmapp%22%2C%22value%22%3A%22%23osmapp%22%7D%5D%2C%22date__gte%22%3A%5B%7B%22label%22%3A%222021-04-24%22%2C%22value%22%3A%222021-04-24%22%7D%5D%2C%22date__lte%22%3A%5B%7B%22label%22%3A%222024-01-05%22%2C%22value%22%3A%222024-01-05%22%7D%5D%7D)
