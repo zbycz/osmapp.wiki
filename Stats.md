@@ -4,7 +4,8 @@
 | ----- | --------------------- | ------------------- | --------------- | ----------
 | 24/5  | [53,295][2405]        | 553,318             | 53 (11)         | 7
 | 24/6  | [46,887 + 6,652][2406]| 592,193             | 66 (19)         | 5
-Note: vercel requests are `osmapp.org/default/[...all]` + `openclimbing.org/default/[...alll]`
+
+**Note:** vercel requests are only `osmapp.org/default/[...all]` + `openclimbing.org/default/[...alll]`. Total visible in linked image (but that includes also PR preview URLs)
 
 
 [1]: https://vercel.com/osm-app-team/~/usage/networking-top-paths?projectId=Qmb4HvSwhfLRJYf8UF6ZRN7FPCKxoeFgiSpVRUwaSdA92V&from=1714514400000&to=1717192799000
