@@ -6,16 +6,17 @@
 | 24/6  | [46k + 6k][2406]      | 592,193             | 66 (19)         | 5
 | 24/7  | [64k + 8k][2407]      | 402,752             | 180 (108)       | 4
 | 24/8  | [69k + 11k][2408]     | 373,719             | 63 (17)         | 7
+| 24/9  | [92k + 32k][2408]     | 691,117             | 208 (97)        | 21
 
 - **vercel requests** are only `osmapp.org/default/[...all]` + `openclimbing.org/default/[...alll]`. Total visible in linked image (but that includes also PR preview URLs)
 - **changesets** non-climbing changesets are in brackets
 
 -----
 
-[1]: https://vercel.com/osm-app-team/~/usage/networking-top-paths?projectId=Qmb4HvSwhfLRJYf8UF6ZRN7FPCKxoeFgiSpVRUwaSdA92V&from=1714514400000&to=1717192799000
+[1]: https://vercel.com/osm-app-team/~/usage/networking-top-paths?projectId=Qmb4HvSwhfLRJYf8UF6ZRN7FPCKxoeFgiSpVRUwaSdA92V&from=1725141600000&to=1727733599000
 [2]: https://cloud.maptiler.com/account/analytics?chart=bar&classifier=services&period=last_billing_period&group=request
 [3]: https://osmcha.org/?filters=%7B%22comment%22%3A%5B%7B%22label%22%3A%22%23osmapp%22%2C%22value%22%3A%22%23osmapp%22%7D%5D%2C%22date__gte%22%3A%5B%7B%22label%22%3A%222024-08-01%22%2C%22value%22%3A%222024-08-01%22%7D%5D%2C%22date__lte%22%3A%5B%7B%22label%22%3A%222024-08-31%22%2C%22value%22%3A%222024-08-31%22%7D%5D%7D
-[4]: https://ent8r.github.io/NotesReview/?view=list&query=osmapp&limit=250&after=2024-09-01&before=2024-09-30
+[4]: https://ent8r.github.io/NotesReview/?view=list&query=osmapp&limit=250&after=2024-10-01&before=2024-10-31
 
 [2405]: https://github.com/zbycz/osmapp/assets/385047/2801beca-7026-49ee-8713-9e20a196681c
 [2406]: https://github.com/zbycz/osmapp/assets/385047/5d64b446-9643-46c1-ba13-1809cc12d7a7
