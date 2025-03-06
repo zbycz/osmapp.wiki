@@ -1,4 +1,19 @@
-## General stats
+## Global stats
+
+
+From beginning to 2025-03-05
+- 1400 changesets
+- more than 250 notes
+
+2021 to 2024-01-04
+- 593 changesets (30 deletion changesets) - [link](https://osmcha.org/?filters=%7B%22comment%22%3A%5B%7B%22label%22%3A%22%23osmapp%22%2C%22value%22%3A%22%23osmapp%22%7D%5D%2C%22date__gte%22%3A%5B%7B%22label%22%3A%222021-04-24%22%2C%22value%22%3A%222021-04-24%22%7D%5D%2C%22date__lte%22%3A%5B%7B%22label%22%3A%222024-01-05%22%2C%22value%22%3A%222024-01-05%22%7D%5D%7D)
+- 68 notes - [link](https://ent8r.github.io/NotesReview/?view=list&query=osmapp&limit=250)
+
+
+
+
+
+## Monhly stats
 
 | month | [vercel requests][1]  | [maptiler tiles][2] | [changesets][3] | [notes][4] | umami SSR
 | ----- | --------------------- | ------------------- | --------------- | ---------- | ---------
@@ -8,6 +23,7 @@
 | 24/8  | [69k + 11k][2408]     | 373,719             | 63 (17)         | 7
 | 24/9  | 92k + 32k             | 691,117             | 208 (97)        | 21
 | 24/12 | [628k][2412] *        | 609,211             | 172 (78)        | 10         | avg 100 visitors/day 
+| 25/2  | 949k *                | 1,200,000           | 200 (56)        | 11         | avg 300 visitors/day
 
 (*) google is indexing.. :)
 
@@ -26,11 +42,6 @@
 [2407]: https://github.com/user-attachments/assets/eb775fde-3ac1-475d-a511-35e761dc57d6
 [2408]: https://github.com/user-attachments/assets/bac80d2b-2c70-41b2-84e9-93e6e9c06618
 [2412]: https://github.com/user-attachments/assets/74ade041-b1eb-45ce-a68d-bd248fc2a785
-
-
-2021 to 2024-01-04
-- 593 changesets (30 deletion changesets) - [link](https://osmcha.org/?filters=%7B%22comment%22%3A%5B%7B%22label%22%3A%22%23osmapp%22%2C%22value%22%3A%22%23osmapp%22%7D%5D%2C%22date__gte%22%3A%5B%7B%22label%22%3A%222021-04-24%22%2C%22value%22%3A%222021-04-24%22%7D%5D%2C%22date__lte%22%3A%5B%7B%22label%22%3A%222024-01-05%22%2C%22value%22%3A%222024-01-05%22%7D%5D%7D)
-- 68 notes - [link](https://ent8r.github.io/NotesReview/?view=list&query=osmapp&limit=250)
 
 
 
