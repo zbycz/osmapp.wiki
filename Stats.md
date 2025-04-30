@@ -30,13 +30,9 @@ From beginning to 2025-03-05
 - **vercel requests** are only `osmapp.org/default/[...all]` + `openclimbing.org/default/[...alll]`. Total visible in linked image (but that includes also PR preview URLs)
 - **changesets** non-climbing changesets are in brackets
 
-
-## Maptiler tiles consumption
-
-![image](https://github.com/user-attachments/assets/cb682bc6-0be6-4c87-b2e3-793c0fa556b6)
-
-
 -----
+
+
 
 [1]: https://vercel.com/osm-app-team/~/usage/networking-top-paths?projectId=Qmb4HvSwhfLRJYf8UF6ZRN7FPCKxoeFgiSpVRUwaSdA92V&from=1725141600000&to=1727733599000
 [2]: https://cloud.maptiler.com/account/analytics?chart=bar&classifier=services&period=last_billing_period&group=request
@@ -51,6 +47,12 @@ From beginning to 2025-03-05
 
 
 
+# Maptiler tiles consumption (sponsorship)
+
+![image](https://github.com/user-attachments/assets/cb682bc6-0be6-4c87-b2e3-793c0fa556b6)
+
+
+-----
 
 ## Hackernews numbers (2023-12-28)
 
