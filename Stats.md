@@ -13,7 +13,7 @@ From beginning to 2025-03-05
 
 
 
-## Monhly stats
+## Monthly stats
 
 | month | [vercel requests][1]  | [maptiler tiles][2] | [changesets][3] | [notes][4] | umami SSR
 | ----- | --------------------- | ------------------- | --------------- | ---------- | ---------
@@ -29,6 +29,12 @@ From beginning to 2025-03-05
 
 - **vercel requests** are only `osmapp.org/default/[...all]` + `openclimbing.org/default/[...alll]`. Total visible in linked image (but that includes also PR preview URLs)
 - **changesets** non-climbing changesets are in brackets
+
+
+## Maptiler tiles consumption
+
+![image](https://github.com/user-attachments/assets/cb682bc6-0be6-4c87-b2e3-793c0fa556b6)
+
 
 -----
 
