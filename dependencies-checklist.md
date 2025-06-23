@@ -1,0 +1,1 @@
+copy from https://github.com/zbycz/osmapp/pull/1118
