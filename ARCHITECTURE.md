@@ -1,4 +1,6 @@
 
+> AI generated docs: https://deepwiki.com/zbycz/osmapp
+
 
 ## Clicking POIs in map
 
