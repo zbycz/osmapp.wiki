@@ -24,9 +24,9 @@ From beginning to 2025-03-05
 | 24/9  | 92k + 32k             | 691,117             | 208 (97)        | 21
 | 24/12 | [628k][2412] *        | 609,211             | 172 (78)        | 10         | avg 100 visitors/day 
 | 25/2  | 949k *                | 1,200,000           | 200 (56)        | 11         | avg 300 visitors/day
-| 25/6  | 466k                  | 1,276,339           |              | 8
+| 25/6  | 466k *                | 1,276,339           | 223 (81)        | 8
 
-(*) ai bots are [ddosing](https://github.com/zbycz/osmapp/issues/986)..
+(*) ai bots are [DDoSing](https://github.com/zbycz/osmapp/issues/986)..
 
 - **vercel function** is total function invocations for osmapp+openclimbing  (last 30 days to allow better comparison)
 - **changesets** non-climbing changesets are in brackets
