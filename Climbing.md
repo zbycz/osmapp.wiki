@@ -2,8 +2,7 @@ See https://wiki.openstreetmap.org/wiki/Key:wikimedia_commons:path for our taggi
 
 Also some details: https://wiki.openstreetmap.org/wiki/Openclimbing.org
 
-
-## Initial project notes from September 10, 2023
+# Initial project notes from September 10, 2023
 
 ```
 // https://wiki.openstreetmap.org/wiki/Climbing
