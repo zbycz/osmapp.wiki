@@ -15,7 +15,7 @@ From beginning to 2025-03-05
 
 ## Monthly stats
 
-| month | [vercel requests][1]  | [maptiler tiles][2] | [changesets][3] | [notes][4] | umami SSR
+| month | [vercel functions][1] | [maptiler tiles][2] | [changesets][3] | [notes][4] | umami SSR
 | ----- | --------------------- | ------------------- | --------------- | ---------- | ---------
 | 24/5  | [53k][2405]           | 553,318             | 53 (11)         | 7
 | 24/6  | [46k + 6k][2406]      | 592,193             | 66 (19)         | 5
@@ -24,10 +24,11 @@ From beginning to 2025-03-05
 | 24/9  | 92k + 32k             | 691,117             | 208 (97)        | 21
 | 24/12 | [628k][2412] *        | 609,211             | 172 (78)        | 10         | avg 100 visitors/day 
 | 25/2  | 949k *                | 1,200,000           | 200 (56)        | 11         | avg 300 visitors/day
+| 25/6  | 466k                  | 1,276,339           |              | 8
 
-(*) google is indexing.. :)
+(*) ai bots are [ddosing](https://github.com/zbycz/osmapp/issues/986)..
 
-- **vercel requests** are only `osmapp.org/default/[...all]` + `openclimbing.org/default/[...alll]`. Total visible in linked image (but that includes also PR preview URLs)
+- **vercel function** is total function invocations for osmapp+openclimbing  (last 30 days to allow better comparison)
 - **changesets** non-climbing changesets are in brackets
 
 -----
@@ -36,8 +37,8 @@ From beginning to 2025-03-05
 
 [1]: https://vercel.com/osm-app-team/~/usage/networking-top-paths?projectId=Qmb4HvSwhfLRJYf8UF6ZRN7FPCKxoeFgiSpVRUwaSdA92V&from=1725141600000&to=1727733599000
 [2]: https://cloud.maptiler.com/account/analytics?chart=bar&classifier=services&period=last_billing_period&group=request
-[3]: https://osmcha.org/?filters=%7B%22comment%22%3A%5B%7B%22label%22%3A%22%23osmapp%22%2C%22value%22%3A%22%23osmapp%22%7D%5D%2C%22date__gte%22%3A%5B%7B%22label%22%3A%222024-12-01%22%2C%22value%22%3A%222024-12-01%22%7D%5D%2C%22date__lte%22%3A%5B%7B%22label%22%3A%222024-12-31%22%2C%22value%22%3A%222024-12-31%22%7D%5D%7D
-[4]: https://ent8r.github.io/NotesReview/?view=list&query=osmapp&limit=250&status=all&after=2024-12-01&before=2024-12-31
+[3]: https://osmcha.org/?filters=%7B%22comment%22%3A%5B%7B%22label%22%3A%22%23osmapp%22%2C%22value%22%3A%22%23osmapp%22%7D%5D%2C%22date__gte%22%3A%5B%7B%22label%22%3A%222025-06-01%22%2C%22value%22%3A%222025-06-01%22%7D%5D%2C%22date__lte%22%3A%5B%7B%22label%22%3A%222025-07-01%22%2C%22value%22%3A%222025-07-01%22%7D%5D%7D
+[4]: https://ent8r.github.io/NotesReview/?view=list&query=osmapp&limit=250&status=all&after=2025-06-01&before=2025-07-01
 
 [2405]: https://github.com/zbycz/osmapp/assets/385047/2801beca-7026-49ee-8713-9e20a196681c
 [2406]: https://github.com/zbycz/osmapp/assets/385047/5d64b446-9643-46c1-ba13-1809cc12d7a7
