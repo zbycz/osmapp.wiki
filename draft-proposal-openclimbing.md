@@ -1,12 +1,18 @@
+https://community.openstreetmap.org/c/general/tagging/70
+
+[RFC] Mapping (climbing) routes using images
+
+
 Hi,
 
-we would like to propose a new tagging schema for climbing routes in OSM.
+we would like to discuss a new tagging schema for (climbing) routes overlayed over an image.
 
-Currently, more than 60,000 climbing-related features exist (routes, crags, areas). What is still missing is an open-data approach to marking climbing topos - ie. **maps of the rock faces.** The route always has a name + difficulty grading and is physically equipped by in-drilled, glued bolts/anchors on the rock. Climbers need information about the position of the bolts which define their chosen route.
+Currently, more than 60,000 climbing-related features exist (routes, crags, areas). What is still missing is an open-data approach to marking climbing topos - ie. **maps of the rock faces.** 
 
-The rock faces have different inclinations - a slab, vertical face or overhang. And only the slab can be practically marked with OSM nodes for each bolt, which coould be connected in OSM by a way with `climbing=route`. The non-digital approach is description like *"climb 2m to the shelf, then continue left along the crack to the top"* – which is both hard to understand and hard to write.
+The route always has a name + difficulty grading and is physically equipped by in-drilled, glued bolts/anchors on the rock. Climbers need information about the position of the bolts which define their chosen route. The rock faces have different inclinations - a slab, vertical face or overhang. And only the slab can be practically marked with OSM nodes for each bolt, which coould be connected in OSM by a way with `climbing=route`. The non-digital approach is description like *"climb 2m to the shelf, then continue left along the crack to the top"* – which is both hard to understand and hard to write.
 
-So we eventually came up with a schema, where routes can be described by a linestring defined by relative percentage coordinates on an image. You can find the whole definition here: https://osm.wiki/Key:wikimedia_commons:path
+So we eventually came up with a schema, where routes can be described by a linestring defined by percentage coordinates on an image. You can find the whole definition here: https://osm.wiki/Key:wikimedia_commons:path
+
 
 Basically these two tags:
 ```
@@ -19,7 +25,7 @@ would say the climber can look at the Wikimedia photo and the route is between p
 2. x: 64.2% y: 45.3%
 3. x: 55.7% y: 17.7%
 
-Example – [in OSM.org](https://www.openstreetmap.org/node/11570960584) – [demo viewer](https://openclimbing.org/node/11570960584):
+Example image – [in OSM.org](https://www.openstreetmap.org/node/11570960584) – [demo viewer](https://openclimbing.org/node/11570960584):
 ![800px-Image_overlay_example.jpg|663x500, 50%](upload://gUO8vNx8RoteHzdqAIoxV23d5C6.jpeg)
 
 
@@ -54,4 +60,3 @@ cc @harahu, @Adam_Franco, @_MisterY, @StC, @brightj, @Halbmastwurf
 
 
 Screenshots from the [openclimbing.org](https://openclimbing.org):
-// all from [osm.wiki/Openclimbing.org](https://osm.wiki/Openclimbing.org)
