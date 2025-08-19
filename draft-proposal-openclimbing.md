@@ -54,9 +54,10 @@ With @jvaclavik we designed a **proof-of-concept app** with editor, to show how 
 
 It's OsmAPP enhanced with two additional parts: *climbing map* and *topo editor*. Both parts are described on the wiki, see the Technical overview section: [osm.wiki/Openclimbing.org](https://osm.wiki/Openclimbing.org)
 
-We would really appreciate feedback from the community on whether this approach fits into OSM tagging conventions and how it might be improved. (Before submiting a formal proposal.)
+We would really appreciate feedback from the community on whether this approach fits into OSM tagging conventions and how it might be improved.
 
 cc @harahu, @Adam_Franco, @_MisterY, @StC, @brightj, @Halbmastwurf
 
 
 Screenshots from the [openclimbing.org](https://openclimbing.org):
+// TODO include images from wiki
