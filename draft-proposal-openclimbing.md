@@ -7,9 +7,9 @@ Hi,
 
 we would like to discuss a new tagging schema for (climbing) routes overlayed over an image.
 
-Currently, more than 60,000 climbing-related features exist (routes, crags, areas). What is still missing is an open-data approach to marking climbing topos - ie. **maps of the rock faces.** 
+Currently, more than 60,000 climbing-related features exist (routes, crags, areas). What we'd like to add is an open-data approach to marking climbing topos - ie. **maps of the rock faces.** 
 
-The route always has a name + difficulty grading and is physically equipped by in-drilled, glued bolts/anchors on the rock. Climbers need information about the position of the bolts which define their chosen route. The rock faces have different inclinations - a slab, vertical face or overhang. And only the slab can be practically marked with OSM nodes for each bolt, which coould be connected in OSM by a way with `climbing=route`. The non-digital approach is description like *"climb 2m to the shelf, then continue left along the crack to the top"* – which is both hard to understand and hard to write.
+The route always has a name + difficulty grading and is physically equipped by in-drilled glued bolts/anchors on the rock. Climbers need information about the position of the bolts which define their chosen route. The rock faces have different inclinations - a slab, vertical face or overhang. And only the slab can be practically marked with OSM nodes for each bolt, which coould be connected in OSM by a way with `climbing=route`. The non-digital approach is description like *"climb 2m to the shelf, then continue left along the crack to the top"* – which is both hard to understand and hard to write.
 
 So we eventually came up with a schema, where routes can be described by a linestring defined by percentage coordinates on an image. You can find the whole definition here: https://osm.wiki/Key:wikimedia_commons:path
 
@@ -40,14 +40,15 @@ Of course - to make it really helpful, their app must overlay the position over 
     * via ferratas - sketching a route in the photo conveys much more information than purely geographical data
     * avalanche exposure - marking the area in a photo gives much better perspective, potentially saving life
     * navigating a path through vast area (desert/ice) where target is clearly visible, but route changes seasonaly, or is optional.
-* there is no limit on how many tags can be applied to a feature, so no issues seem to be from the technical standpoint
+* from the technical standpoint, there is no limit on how many tags can be applied to a feature, so no issues seem to be here
 * this will bring more climbers to contribute to OSM, perhaps not only around rocks
-* having the data directly in OSM allows discoverablity and offline usability
+* having the data directly in OSM allows discoverablity (important) and offline usability
+* the same schema could work above other image tags like `image=*` / `image:path=*`, but I don't see need for that now. 
 
 **Disadvantages / questions:**
 
 * the numbers in `wikimedia_commons:path` are readable by human - but unlikely for anyone to do so. Perhaps, similar to `color=#ff6600`, `opening_hours` or `turn:lanes`
-* not sure about the key - maybe `wikimedia_commons:linestring` could be better?
+* not sure about the key - maybe `wikimedia_commons:linestring` could be better? 
 * not sure about the encoding, maybe using full 68.2% could be more human-readable?
 
 With @jvaclavik we designed a **proof-of-concept app** with editor, to show how this could work - see [openclimbing.org](https://openclimbing.org).
@@ -59,5 +60,5 @@ We would really appreciate feedback from the community on whether this approach 
 cc @harahu, @Adam_Franco, @_MisterY, @StC, @brightj, @Halbmastwurf
 
 
-Screenshots from the [openclimbing.org](https://openclimbing.org):
+Screenshots from the [openclimbing.org](https://openclimbing.org) app:
 // TODO include images from wiki
