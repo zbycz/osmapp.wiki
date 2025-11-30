@@ -1,7 +1,6 @@
 
 > AI generated docs: https://deepwiki.com/zbycz/osmapp
 
-
 ## Clicking POIs in map
 
 When clicking a feature on map (`useOnMapClicked`), we only get skeleton. That is a feature without tags, only with a few properties computed by our MVT tiles provider. We get `name`, `class` and `subclass`.
@@ -29,3 +28,11 @@ This is done by next.js extension `getIntitialProps` on the `App` component. It 
    - osm data is converted to osmapp `Feature` type by `osmToFeature()` – compatible with GeoJSON spec
    - `addSchemaToFeature()` adds the iD presets and fields (we also fetch fresh `fetchSchemaTranslations()`). iD schema is still experimental, if this fails, osmapp will show just tags.
 4. `addMembersAndParents()` – currently switched on only for select features
+
+
+# ClimbingTiles docs
+[src/server/climbing-tiles/README.md](https://github.com/zbycz/osmapp/blob/master/src/server/climbing-tiles/README.md)
+
+# Custom maplibre sprite docs
+[public/sprites.md](https://github.com/zbycz/osmapp/blob/master/public/sprites.md)
+
