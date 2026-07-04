@@ -1,8 +1,12 @@
+SVGs from figma: https://www.figma.com/design/FEwO6iAGQDNbnmEKnv83VVZr/osmcz-v2?node-id=1454-218&t=ZVi1LJqTFGEkq6om-0
+-----
+
 
 <details>
 <summary>obecná pravdila</summary>
 
 <general guidelines>
+
 **Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
 
 ## 1. Think Before Coding
@@ -95,7 +99,7 @@ Checkoutni si někde bokem branch https://github.com/zbycz/osmapp/tree/upload a 
 
 Chci abys udělal to udělal jinak ve složce ./osmapp:
 
-1)UI: Pod tlačítkem UPRAVIT MÍSTO ve FeaturePanel, bude jen textové tlačítko bez ohraničení, v podstatě šedivý odkaz "Nahrát obrázek"
+1) UI: Pod tlačítkem UPRAVIT MÍSTO ve FeaturePanel, bude jen textové tlačítko bez ohraničení, v podstatě šedivý odkaz "Nahrát obrázek"
     - ukázat tlačítko pouze v případě, že aktuální feature má tags.name && feature.center && osm user is logged in
 
 2) dialog:
