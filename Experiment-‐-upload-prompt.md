@@ -146,3 +146,13 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 </component refactoring rules>
 
 </details>
+
+
+
+![Svg](https://raw.githubusercontent.com/wiki/zbycz/osmapp/upload-prompt/upload1.svg)
+
+![Svg](https://raw.githubusercontent.com/wiki/zbycz/osmapp/upload-prompt/upload2.svg)
+
+![Svg](https://raw.githubusercontent.com/wiki/zbycz/osmapp/upload-prompt/upload3.svg)
+
+![Svg](https://raw.githubusercontent.com/wiki/zbycz/osmapp/upload-prompt/upload4.svg)
