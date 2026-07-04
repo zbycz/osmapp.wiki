@@ -1,5 +1,63 @@
 SVGs from figma: https://www.figma.com/design/FEwO6iAGQDNbnmEKnv83VVZr/osmcz-v2?node-id=1454-218&t=ZVi1LJqTFGEkq6om-0
+
 -----
+V projektu máš ./osmapp projekt z https://github.com/zbycz/osmapp
+a wireframy svg + jpg
+
+Checkoutni si někde bokem branch https://github.com/zbycz/osmapp/tree/upload a podívej se na její diff. Najdeš tam server-side upload obrázků na wikimedia commons.
+
+Chci abys udělal to udělal jinak ve složce ./osmapp:
+
+1) UI: Pod tlačítkem UPRAVIT MÍSTO ve FeaturePanel, bude jen textové tlačítko bez ohraničení, v podstatě šedivý odkaz "Nahrát obrázek"
+    - ukázat tlačítko pouze v případě, že aktuální feature má tags.name && feature.center && osm user is logged in
+
+2) dialog:
+- po kliku na tlačítko se otevře UploadDialog
+ - Dialog bude mít stejnou šířku jako výchozí EditDialog, nebo fullscreenově pro mobil (mrkni jak to má EditDialog)
+ - dle obrázku
+
+- screen 1:
+    - UI: viz upload1.jpg upload1.svg
+    - implementuj přihlášení na wikipedii, pomocí libky v té větvi `upload`: `src/server/upload/mediawiki`, stačí ji trochu rozšířit.
+    - Přihlášení bude přes OAuth, pomocí popup.
+    - Tady je moje oauth app, ulož to do .env: client application key: 3f92eb542da5ccc5742b947de25030e5
+    - přesměrování pak chci na /wikimedia-oauth-callback.html -- viz podobně to osm
+    - ty loga si někde stáhni v SVG a přidej do repa - prostě logo commons a logo wikipedie i s tím textem pod zeměkoulí
+
+- screen 2: pokud je uživatel přihlášen ukáže se rovnou screen 2: viz upload2.jpg + upload2.svg
+
+- screen 3:
+    - po výběru obrázku se ukáže ten obrázek zmenšený, max-height 222px, a pod tím:
+    - pole název - použij TextField outlined.
+        - jako výchozí hodnotu mrkni jak se vyráběl název ve větvi `upload`, je tam chytristika ohledně name, a přeložený preset label.
+        - pokud tento filename je nahraný (checkni funkcí z `upload` větve), tak rovnou přidej suffix "(2)" - zas to okopíruj z `upload` větve
+        - vpravo bude file extension obrázku needitovatelný, typicky jpg nebo heic, apod.
+        - pokud uživatel změní název, zase po 500ms proveď kontrolu jestli je dostupný. Dej tam pak někam třeba zelený háček. Případně error propku.
+    - pole kategorie
+        - jedná se o autocomplete, který dohledává kategorie z wikimedia commons projektu
+        - po kliku do prázdného pole se nabídnou naposledy použité hodnoty (ulož do localStorage key: usedCommonsCategories)
+        - po napsání pár písmen se začne vyhledávat a uživatel si může zvolit jednu kategorii
+    - tlačítko "nahrát"
+        - jde na něj kliknout jedině když název je volný a kategorie vybrána
+        - pak se provede ten proces z `upload` větve, ale čistě v prohlížeči, nějak to přeportuj. Nebude potřeba ani ten s3 bucket, prostě se to rovnou uploadne pomocí té libky `src/server/upload/mediawiki` pod přihlášeným wikimedia uživatelem.
+        - po úspěšném nahrání na commons se pak provede request na uložení tohoto nového obrázku k aktuální featuře
+            - vyrob si objekt changes: EditDataItem[], použij saveChanges()
+            - udělej si jednoduchou funkci která stáhne aktuální item přes fetchFreshItem a přidá první volný tag `wikimedia_commons` případně `wikimedia_commons:2` atd. s hodnotou `File:...` nahraného souboru.
+
+- screen 4:
+    - když se to povede ukáže se success screen: viz upload3.jpg + upload3.svg
+    - obrázek vlevo už se bude tahat pomocí getCommonsImageUrl()
+
+
+Obecně:
+- na překlady použij hlášky s tags i values (viz replaceTags())
+- všechen nový kód co přidáš ať je v src/components/FeaturePanel/UploadDialog - třeba tam dej i podsložku services/mediawiki z toho `upload` větve, apod
+- dej pozor ať nepřidáš nic do src/server
+- napiš i jeden happy path integrační jest test, který omockuje APIčka/fetch
+
+
+
+
 
 
 <details>
@@ -87,61 +145,4 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 
 </component refactoring rules>
 
-------------
-# User prompt:
 </details>
-
-
-V projektu máš ./osmapp projekt z https://github.com/zbycz/osmapp
-a wireframy svg + jpg
-
-Checkoutni si někde bokem branch https://github.com/zbycz/osmapp/tree/upload a podívej se na její diff. Najdeš tam server-side upload obrázků na wikimedia commons.
-
-Chci abys udělal to udělal jinak ve složce ./osmapp:
-
-1) UI: Pod tlačítkem UPRAVIT MÍSTO ve FeaturePanel, bude jen textové tlačítko bez ohraničení, v podstatě šedivý odkaz "Nahrát obrázek"
-    - ukázat tlačítko pouze v případě, že aktuální feature má tags.name && feature.center && osm user is logged in
-
-2) dialog:
-- po kliku na tlačítko se otevře UploadDialog
- - Dialog bude mít stejnou šířku jako výchozí EditDialog, nebo fullscreenově pro mobil (mrkni jak to má EditDialog)
- - dle obrázku
-
-- screen 1:
-    - UI: viz upload1.jpg upload1.svg
-    - implementuj přihlášení na wikipedii, pomocí libky v té větvi `upload`: `src/server/upload/mediawiki`, stačí ji trochu rozšířit.
-    - Přihlášení bude přes OAuth, pomocí popup.
-    - Tady je moje oauth app, ulož to do .env: client application key: 3f92eb542da5ccc5742b947de25030e5
-    - přesměrování pak chci na /wikimedia-oauth-callback.html -- viz podobně to osm
-    - ty loga si někde stáhni v SVG a přidej do repa - prostě logo commons a logo wikipedie i s tím textem pod zeměkoulí
-
-- screen 2: pokud je uživatel přihlášen ukáže se rovnou screen 2: viz upload2.jpg + upload2.svg
-
-- screen 3:
-    - po výběru obrázku se ukáže ten obrázek zmenšený, max-height 222px, a pod tím:
-    - pole název - použij TextField outlined.
-        - jako výchozí hodnotu mrkni jak se vyráběl název ve větvi `upload`, je tam chytristika ohledně name, a přeložený preset label.
-        - pokud tento filename je nahraný (checkni funkcí z `upload` větve), tak rovnou přidej suffix "(2)" - zas to okopíruj z `upload` větve
-        - vpravo bude file extension obrázku needitovatelný, typicky jpg nebo heic, apod.
-        - pokud uživatel změní název, zase po 500ms proveď kontrolu jestli je dostupný. Dej tam pak někam třeba zelený háček. Případně error propku.
-    - pole kategorie
-        - jedná se o autocomplete, který dohledává kategorie z wikimedia commons projektu
-        - po kliku do prázdného pole se nabídnou naposledy použité hodnoty (ulož do localStorage key: usedCommonsCategories)
-        - po napsání pár písmen se začne vyhledávat a uživatel si může zvolit jednu kategorii
-    - tlačítko "nahrát"
-        - jde na něj kliknout jedině když název je volný a kategorie vybrána
-        - pak se provede ten proces z `upload` větve, ale čistě v prohlížeči, nějak to přeportuj. Nebude potřeba ani ten s3 bucket, prostě se to rovnou uploadne pomocí té libky `src/server/upload/mediawiki` pod přihlášeným wikimedia uživatelem.
-        - po úspěšném nahrání na commons se pak provede request na uložení tohoto nového obrázku k aktuální featuře
-            - vyrob si objekt changes: EditDataItem[], použij saveChanges()
-            - udělej si jednoduchou funkci která stáhne aktuální item přes fetchFreshItem a přidá první volný tag `wikimedia_commons` případně `wikimedia_commons:2` atd. s hodnotou `File:...` nahraného souboru.
-
-- screen 4:
-    - když se to povede ukáže se success screen: viz upload3.jpg + upload3.svg
-    - obrázek vlevo už se bude tahat pomocí getCommonsImageUrl()
-
-
-Obecně:
-- na překlady použij hlášky s tags i values (viz replaceTags())
-- všechen nový kód co přidáš ať je v src/components/FeaturePanel/UploadDialog - třeba tam dej i podsložku services/mediawiki z toho `upload` větve, apod
-- dej pozor ať nepřidáš nic do src/server
-- napiš i jeden happy path integrační jest test, který omockuje APIčka/fetch
